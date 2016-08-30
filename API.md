@@ -4,7 +4,7 @@
 
 ---
 
-**`public static function init($tplpath, $cache_enabled = true)`**
+**`public static function Template::init($tplpath, $cache_enabled = true)`**
 
  Инициализирует шаблонизатор, задает каталог, хранящий шаблоны (файлы .html)  
 
@@ -14,7 +14,7 @@
 
 ---
 
-**`public static function addUserFunctionHandler($f)`**
+**`public static function Template::addUserFunctionHandler($f)`**
 
 Назначает пользовательский обработчик пайп-функций
 
@@ -26,7 +26,7 @@
 
 ---
 
-**`public static function addGlobalVar($name, $val)`**
+**`public static function Template::addGlobalVar($name, $val)`**
 
 Добавляет новый глобальный аргумент (глобальную переменную)
 
@@ -36,7 +36,7 @@
 
 ---
 
-**`public static function build($tplname, $values)`**
+**`public static function Template::build($tplname, $values)`**
 
 Выполняет подстановку в аргументов в шаблон из указанного файла
 
@@ -46,7 +46,7 @@
 
 ---
 
-**`public static function build_str($tplstr, $values)`**
+**`public static function Template::build_str($tplstr, $values)`**
 
 Выполняет подстановку в аргументов в шаблон, переданный функции напрямую
 
